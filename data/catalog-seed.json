@@ -1,0 +1,2669 @@
+{
+  "market": "United States",
+  "currency": "USD",
+  "priceList": "PL-US-1026",
+  "effective": "2026-10-12",
+  "membershipFee": 29.99,
+  "membershipNote": "Annual Preferred Member membership is not included in starter pack prices.",
+  "items": [
+    {
+      "category": "product",
+      "name": "V-TEDETOX",
+      "code": null,
+      "handle": null,
+      "skuRetail": null,
+      "skuAffiliate": null,
+      "skuInfluencer": null,
+      "skuLoyalty": null,
+      "pv": 6,
+      "gv": null,
+      "bv": null,
+      "itemCount": null,
+      "scanner": false,
+      "affiliateValue": null,
+      "contents": [],
+      "retailPrice": 13.5,
+      "affiliatePrice": 9.0,
+      "influencerPrice": 2.6,
+      "loyaltyPrice": 3.2,
+      "priceNote": null,
+      "sortOrder": 1
+    },
+    {
+      "category": "product",
+      "name": "S-BALANCE",
+      "code": null,
+      "handle": null,
+      "skuRetail": null,
+      "skuAffiliate": null,
+      "skuInfluencer": null,
+      "skuLoyalty": null,
+      "pv": 19,
+      "gv": null,
+      "bv": null,
+      "itemCount": null,
+      "scanner": false,
+      "affiliateValue": null,
+      "contents": [],
+      "retailPrice": 42.0,
+      "affiliatePrice": 27.5,
+      "influencerPrice": 7.0,
+      "loyaltyPrice": 8.5,
+      "priceNote": null,
+      "sortOrder": 2
+    },
+    {
+      "category": "product",
+      "name": "V-ASCULAX",
+      "code": null,
+      "handle": null,
+      "skuRetail": null,
+      "skuAffiliate": null,
+      "skuInfluencer": null,
+      "skuLoyalty": null,
+      "pv": 19,
+      "gv": null,
+      "bv": null,
+      "itemCount": null,
+      "scanner": false,
+      "affiliateValue": null,
+      "contents": [],
+      "retailPrice": 42.0,
+      "affiliatePrice": 27.5,
+      "influencerPrice": 7.0,
+      "loyaltyPrice": 8.5,
+      "priceNote": null,
+      "sortOrder": 3
+    },
+    {
+      "category": "product",
+      "name": "V-CONTROL",
+      "code": null,
+      "handle": null,
+      "skuRetail": null,
+      "skuAffiliate": null,
+      "skuInfluencer": null,
+      "skuLoyalty": null,
+      "pv": 19,
+      "gv": null,
+      "bv": null,
+      "itemCount": null,
+      "scanner": false,
+      "affiliateValue": null,
+      "contents": [],
+      "retailPrice": 42.0,
+      "affiliatePrice": 27.5,
+      "influencerPrice": 7.0,
+      "loyaltyPrice": 8.5,
+      "priceNote": null,
+      "sortOrder": 4
+    },
+    {
+      "category": "product",
+      "name": "V-CURCUMAX",
+      "code": null,
+      "handle": null,
+      "skuRetail": null,
+      "skuAffiliate": null,
+      "skuInfluencer": null,
+      "skuLoyalty": null,
+      "pv": 19,
+      "gv": null,
+      "bv": null,
+      "itemCount": null,
+      "scanner": false,
+      "affiliateValue": null,
+      "contents": [],
+      "retailPrice": 42.0,
+      "affiliatePrice": 27.5,
+      "influencerPrice": 7.0,
+      "loyaltyPrice": 8.5,
+      "priceNote": null,
+      "sortOrder": 5
+    },
+    {
+      "category": "product",
+      "name": "V-FORTYFLORA",
+      "code": null,
+      "handle": null,
+      "skuRetail": null,
+      "skuAffiliate": null,
+      "skuInfluencer": null,
+      "skuLoyalty": null,
+      "pv": 19,
+      "gv": null,
+      "bv": null,
+      "itemCount": null,
+      "scanner": false,
+      "affiliateValue": null,
+      "contents": [],
+      "retailPrice": 42.0,
+      "affiliatePrice": 27.5,
+      "influencerPrice": 7.0,
+      "loyaltyPrice": 8.5,
+      "priceNote": null,
+      "sortOrder": 6
+    },
+    {
+      "category": "product",
+      "name": "V-ITADOL",
+      "code": null,
+      "handle": null,
+      "skuRetail": null,
+      "skuAffiliate": null,
+      "skuInfluencer": null,
+      "skuLoyalty": null,
+      "pv": 19,
+      "gv": null,
+      "bv": null,
+      "itemCount": null,
+      "scanner": false,
+      "affiliateValue": null,
+      "contents": [],
+      "retailPrice": 42.0,
+      "affiliatePrice": 27.5,
+      "influencerPrice": 7.0,
+      "loyaltyPrice": 8.25,
+      "priceNote": null,
+      "sortOrder": 7
+    },
+    {
+      "category": "product",
+      "name": "V-ITALAY",
+      "code": null,
+      "handle": null,
+      "skuRetail": null,
+      "skuAffiliate": null,
+      "skuInfluencer": null,
+      "skuLoyalty": null,
+      "pv": 19,
+      "gv": null,
+      "bv": null,
+      "itemCount": null,
+      "scanner": false,
+      "affiliateValue": null,
+      "contents": [],
+      "retailPrice": 42.0,
+      "affiliatePrice": 27.5,
+      "influencerPrice": 7.0,
+      "loyaltyPrice": 8.5,
+      "priceNote": null,
+      "sortOrder": 8
+    },
+    {
+      "category": "product",
+      "name": "V-ITALBOOST",
+      "code": null,
+      "handle": null,
+      "skuRetail": null,
+      "skuAffiliate": null,
+      "skuInfluencer": null,
+      "skuLoyalty": null,
+      "pv": 19,
+      "gv": null,
+      "bv": null,
+      "itemCount": null,
+      "scanner": false,
+      "affiliateValue": null,
+      "contents": [],
+      "retailPrice": 42.0,
+      "affiliatePrice": 27.5,
+      "influencerPrice": 7.0,
+      "loyaltyPrice": 8.5,
+      "priceNote": null,
+      "sortOrder": 9
+    },
+    {
+      "category": "product",
+      "name": "V-ITAREN",
+      "code": null,
+      "handle": null,
+      "skuRetail": null,
+      "skuAffiliate": null,
+      "skuInfluencer": null,
+      "skuLoyalty": null,
+      "pv": 19,
+      "gv": null,
+      "bv": null,
+      "itemCount": null,
+      "scanner": false,
+      "affiliateValue": null,
+      "contents": [],
+      "retailPrice": 42.0,
+      "affiliatePrice": 27.5,
+      "influencerPrice": 7.0,
+      "loyaltyPrice": 8.5,
+      "priceNote": null,
+      "sortOrder": 10
+    },
+    {
+      "category": "product",
+      "name": "V-NRGY",
+      "code": null,
+      "handle": null,
+      "skuRetail": null,
+      "skuAffiliate": null,
+      "skuInfluencer": null,
+      "skuLoyalty": null,
+      "pv": 18,
+      "gv": null,
+      "bv": null,
+      "itemCount": null,
+      "scanner": false,
+      "affiliateValue": null,
+      "contents": [],
+      "retailPrice": 42.0,
+      "affiliatePrice": 27.5,
+      "influencerPrice": 7.0,
+      "loyaltyPrice": 9.5,
+      "priceNote": null,
+      "sortOrder": 11
+    },
+    {
+      "category": "product",
+      "name": "V-ORGANEX",
+      "code": null,
+      "handle": null,
+      "skuRetail": null,
+      "skuAffiliate": null,
+      "skuInfluencer": null,
+      "skuLoyalty": null,
+      "pv": 19,
+      "gv": null,
+      "bv": null,
+      "itemCount": null,
+      "scanner": false,
+      "affiliateValue": null,
+      "contents": [],
+      "retailPrice": 42.0,
+      "affiliatePrice": 27.5,
+      "influencerPrice": 7.0,
+      "loyaltyPrice": 8.75,
+      "priceNote": null,
+      "sortOrder": 12
+    },
+    {
+      "category": "product",
+      "name": "DFENZ",
+      "code": null,
+      "handle": null,
+      "skuRetail": null,
+      "skuAffiliate": null,
+      "skuInfluencer": null,
+      "skuLoyalty": null,
+      "pv": 15,
+      "gv": null,
+      "bv": null,
+      "itemCount": null,
+      "scanner": false,
+      "affiliateValue": null,
+      "contents": [],
+      "retailPrice": 45.0,
+      "affiliatePrice": 30.0,
+      "influencerPrice": 15.0,
+      "loyaltyPrice": 17.0,
+      "priceNote": null,
+      "sortOrder": 13
+    },
+    {
+      "category": "product",
+      "name": "SMARTBIOTICS",
+      "code": null,
+      "handle": null,
+      "skuRetail": null,
+      "skuAffiliate": null,
+      "skuInfluencer": null,
+      "skuLoyalty": null,
+      "pv": 15,
+      "gv": null,
+      "bv": null,
+      "itemCount": null,
+      "scanner": false,
+      "affiliateValue": null,
+      "contents": [],
+      "retailPrice": 45.0,
+      "affiliatePrice": 30.0,
+      "influencerPrice": 10.0,
+      "loyaltyPrice": 12.0,
+      "priceNote": null,
+      "sortOrder": 14
+    },
+    {
+      "category": "product",
+      "name": "V-HARMONY",
+      "code": null,
+      "handle": null,
+      "skuRetail": null,
+      "skuAffiliate": null,
+      "skuInfluencer": null,
+      "skuLoyalty": null,
+      "pv": 20,
+      "gv": null,
+      "bv": null,
+      "itemCount": null,
+      "scanner": false,
+      "affiliateValue": null,
+      "contents": [],
+      "retailPrice": 45.0,
+      "affiliatePrice": 30.0,
+      "influencerPrice": 8.0,
+      "loyaltyPrice": 10.0,
+      "priceNote": null,
+      "sortOrder": 15
+    },
+    {
+      "category": "product",
+      "name": "V-PRIME",
+      "code": null,
+      "handle": null,
+      "skuRetail": null,
+      "skuAffiliate": null,
+      "skuInfluencer": null,
+      "skuLoyalty": null,
+      "pv": 20,
+      "gv": null,
+      "bv": null,
+      "itemCount": null,
+      "scanner": false,
+      "affiliateValue": null,
+      "contents": [],
+      "retailPrice": 45.0,
+      "affiliatePrice": 30.0,
+      "influencerPrice": 8.0,
+      "loyaltyPrice": 8.0,
+      "priceNote": null,
+      "sortOrder": 16
+    },
+    {
+      "category": "product",
+      "name": "V-LATTEKAFE",
+      "code": null,
+      "handle": null,
+      "skuRetail": null,
+      "skuAffiliate": null,
+      "skuInfluencer": null,
+      "skuLoyalty": null,
+      "pv": 14,
+      "gv": null,
+      "bv": null,
+      "itemCount": null,
+      "scanner": false,
+      "affiliateValue": null,
+      "contents": [],
+      "retailPrice": 52.5,
+      "affiliatePrice": 35.0,
+      "influencerPrice": 12.0,
+      "loyaltyPrice": 15.0,
+      "priceNote": null,
+      "sortOrder": 17
+    },
+    {
+      "category": "product",
+      "name": "V-LOVEKAFE",
+      "code": null,
+      "handle": null,
+      "skuRetail": null,
+      "skuAffiliate": null,
+      "skuInfluencer": null,
+      "skuLoyalty": null,
+      "pv": 26,
+      "gv": null,
+      "bv": null,
+      "itemCount": null,
+      "scanner": false,
+      "affiliateValue": null,
+      "contents": [],
+      "retailPrice": 52.5,
+      "affiliatePrice": 35.0,
+      "influencerPrice": 9.0,
+      "loyaltyPrice": 10.0,
+      "priceNote": null,
+      "sortOrder": 18
+    },
+    {
+      "category": "product",
+      "name": "V-NEUROKAFE",
+      "code": null,
+      "handle": null,
+      "skuRetail": null,
+      "skuAffiliate": null,
+      "skuInfluencer": null,
+      "skuLoyalty": null,
+      "pv": 26,
+      "gv": null,
+      "bv": null,
+      "itemCount": null,
+      "scanner": false,
+      "affiliateValue": null,
+      "contents": [],
+      "retailPrice": 52.5,
+      "affiliatePrice": 35.0,
+      "influencerPrice": 9.0,
+      "loyaltyPrice": 10.0,
+      "priceNote": null,
+      "sortOrder": 19
+    },
+    {
+      "category": "product",
+      "name": "V-NITRO",
+      "code": null,
+      "handle": null,
+      "skuRetail": null,
+      "skuAffiliate": null,
+      "skuInfluencer": null,
+      "skuLoyalty": null,
+      "pv": 25,
+      "gv": null,
+      "bv": null,
+      "itemCount": null,
+      "scanner": false,
+      "affiliateValue": null,
+      "contents": [],
+      "retailPrice": 52.5,
+      "affiliatePrice": 35.0,
+      "influencerPrice": 8.5,
+      "loyaltyPrice": 9.5,
+      "priceNote": null,
+      "sortOrder": 20
+    },
+    {
+      "category": "product",
+      "name": "V-THERMOKAFE",
+      "code": null,
+      "handle": null,
+      "skuRetail": null,
+      "skuAffiliate": null,
+      "skuInfluencer": null,
+      "skuLoyalty": null,
+      "pv": 26,
+      "gv": null,
+      "bv": null,
+      "itemCount": null,
+      "scanner": false,
+      "affiliateValue": null,
+      "contents": [],
+      "retailPrice": 52.5,
+      "affiliatePrice": 35.0,
+      "influencerPrice": 9.0,
+      "loyaltyPrice": 11.0,
+      "priceNote": null,
+      "sortOrder": 21
+    },
+    {
+      "category": "product",
+      "name": "V-OMEGA 3",
+      "code": null,
+      "handle": null,
+      "skuRetail": null,
+      "skuAffiliate": null,
+      "skuInfluencer": null,
+      "skuLoyalty": null,
+      "pv": 27,
+      "gv": null,
+      "bv": null,
+      "itemCount": null,
+      "scanner": false,
+      "affiliateValue": null,
+      "contents": [],
+      "retailPrice": 63.0,
+      "affiliatePrice": 42.0,
+      "influencerPrice": 8.4,
+      "loyaltyPrice": 10.5,
+      "priceNote": null,
+      "sortOrder": 22
+    },
+    {
+      "category": "product",
+      "name": "VITALPRO",
+      "code": null,
+      "handle": null,
+      "skuRetail": null,
+      "skuAffiliate": null,
+      "skuInfluencer": null,
+      "skuLoyalty": null,
+      "pv": 25,
+      "gv": null,
+      "bv": null,
+      "itemCount": null,
+      "scanner": false,
+      "affiliateValue": null,
+      "contents": [],
+      "retailPrice": 63.0,
+      "affiliatePrice": 42.0,
+      "influencerPrice": 10.0,
+      "loyaltyPrice": 15.0,
+      "priceNote": null,
+      "sortOrder": 23
+    },
+    {
+      "category": "product",
+      "name": "VITALAGE COLLAGEN",
+      "code": null,
+      "handle": null,
+      "skuRetail": null,
+      "skuAffiliate": null,
+      "skuInfluencer": null,
+      "skuLoyalty": null,
+      "pv": 30,
+      "gv": null,
+      "bv": null,
+      "itemCount": null,
+      "scanner": false,
+      "affiliateValue": null,
+      "contents": [],
+      "retailPrice": 67.5,
+      "affiliatePrice": 45.0,
+      "influencerPrice": 11.0,
+      "loyaltyPrice": 13.5,
+      "priceNote": null,
+      "sortOrder": 24
+    },
+    {
+      "category": "product",
+      "name": "V-GLUTATION",
+      "code": null,
+      "handle": null,
+      "skuRetail": null,
+      "skuAffiliate": null,
+      "skuInfluencer": null,
+      "skuLoyalty": null,
+      "pv": 32,
+      "gv": null,
+      "bv": null,
+      "itemCount": null,
+      "scanner": false,
+      "affiliateValue": null,
+      "contents": [],
+      "retailPrice": 67.5,
+      "affiliatePrice": 47.0,
+      "influencerPrice": 10.0,
+      "loyaltyPrice": 11.25,
+      "priceNote": null,
+      "sortOrder": 25
+    },
+    {
+      "category": "product",
+      "name": "GENIUS SHAKE",
+      "code": null,
+      "handle": null,
+      "skuRetail": null,
+      "skuAffiliate": null,
+      "skuInfluencer": null,
+      "skuLoyalty": null,
+      "pv": 25,
+      "gv": null,
+      "bv": null,
+      "itemCount": null,
+      "scanner": false,
+      "affiliateValue": null,
+      "contents": [],
+      "retailPrice": 75.0,
+      "affiliatePrice": 50.0,
+      "influencerPrice": 15.0,
+      "loyaltyPrice": 17.0,
+      "priceNote": null,
+      "sortOrder": 26
+    },
+    {
+      "category": "product",
+      "name": "NOURISH+",
+      "code": null,
+      "handle": null,
+      "skuRetail": null,
+      "skuAffiliate": null,
+      "skuInfluencer": null,
+      "skuLoyalty": null,
+      "pv": 27,
+      "gv": null,
+      "bv": null,
+      "itemCount": null,
+      "scanner": false,
+      "affiliateValue": null,
+      "contents": [],
+      "retailPrice": 75.0,
+      "affiliatePrice": 50.0,
+      "influencerPrice": 18.0,
+      "loyaltyPrice": 20.0,
+      "priceNote": null,
+      "sortOrder": 27
+    },
+    {
+      "category": "product",
+      "name": "PERFORMANCE+",
+      "code": null,
+      "handle": null,
+      "skuRetail": null,
+      "skuAffiliate": null,
+      "skuInfluencer": null,
+      "skuLoyalty": null,
+      "pv": 25,
+      "gv": null,
+      "bv": null,
+      "itemCount": null,
+      "scanner": false,
+      "affiliateValue": null,
+      "contents": [],
+      "retailPrice": 75.0,
+      "affiliatePrice": 50.0,
+      "influencerPrice": 18.0,
+      "loyaltyPrice": 20.0,
+      "priceNote": null,
+      "sortOrder": 28
+    },
+    {
+      "category": "product",
+      "name": "V-DAILY",
+      "code": null,
+      "handle": null,
+      "skuRetail": null,
+      "skuAffiliate": null,
+      "skuInfluencer": null,
+      "skuLoyalty": null,
+      "pv": 35,
+      "gv": null,
+      "bv": null,
+      "itemCount": null,
+      "scanner": false,
+      "affiliateValue": null,
+      "contents": [],
+      "retailPrice": 75.0,
+      "affiliatePrice": 50.0,
+      "influencerPrice": 11.0,
+      "loyaltyPrice": 13.0,
+      "priceNote": null,
+      "sortOrder": 29
+    },
+    {
+      "category": "product",
+      "name": "V-GLUTATION PLUS",
+      "code": null,
+      "handle": null,
+      "skuRetail": null,
+      "skuAffiliate": null,
+      "skuInfluencer": null,
+      "skuLoyalty": null,
+      "pv": 33,
+      "gv": null,
+      "bv": null,
+      "itemCount": null,
+      "scanner": false,
+      "affiliateValue": null,
+      "contents": [],
+      "retailPrice": 75.0,
+      "affiliatePrice": 50.0,
+      "influencerPrice": 11.0,
+      "loyaltyPrice": 13.25,
+      "priceNote": null,
+      "sortOrder": 30
+    },
+    {
+      "category": "product",
+      "name": "V-DAILY SACHET",
+      "code": null,
+      "handle": null,
+      "skuRetail": null,
+      "skuAffiliate": null,
+      "skuInfluencer": null,
+      "skuLoyalty": null,
+      "pv": 30,
+      "gv": null,
+      "bv": null,
+      "itemCount": null,
+      "scanner": false,
+      "affiliateValue": null,
+      "contents": [],
+      "retailPrice": 110.0,
+      "affiliatePrice": 55.0,
+      "influencerPrice": 15.0,
+      "loyaltyPrice": 17.0,
+      "priceNote": null,
+      "sortOrder": 31
+    },
+    {
+      "category": "product",
+      "name": "SCANNER",
+      "code": null,
+      "handle": null,
+      "skuRetail": null,
+      "skuAffiliate": null,
+      "skuInfluencer": null,
+      "skuLoyalty": null,
+      "pv": null,
+      "gv": null,
+      "bv": null,
+      "itemCount": null,
+      "scanner": true,
+      "affiliateValue": null,
+      "contents": [],
+      "retailPrice": null,
+      "affiliatePrice": 300.0,
+      "influencerPrice": null,
+      "loyaltyPrice": null,
+      "priceNote": "Affiliate price only. Retail, Influencer, and Loyalty are N/A.",
+      "sortOrder": 32
+    },
+    {
+      "category": "starter_pack",
+      "name": "01 BASIC",
+      "code": "01",
+      "handle": null,
+      "skuRetail": null,
+      "skuAffiliate": null,
+      "skuInfluencer": null,
+      "skuLoyalty": null,
+      "pv": null,
+      "gv": 120,
+      "bv": 75,
+      "itemCount": 9,
+      "scanner": false,
+      "affiliateValue": 211.0,
+      "contents": [
+        {
+          "item": "V-ORGANEX",
+          "qty": 1
+        },
+        {
+          "item": "V-ITADOL",
+          "qty": 1
+        },
+        {
+          "item": "V-LOVEKAFE",
+          "qty": 1
+        },
+        {
+          "item": "V-TEDETOX",
+          "qty": 4
+        },
+        {
+          "item": "V-NITRO",
+          "qty": 1
+        },
+        {
+          "item": "V-DAILY",
+          "qty": 1
+        }
+      ],
+      "retailPrice": 170.0,
+      "affiliatePrice": 170.0,
+      "influencerPrice": 170.0,
+      "loyaltyPrice": 170.0,
+      "priceNote": "Official US starter pack price on every tier. The $29.99 annual Preferred Member membership is not included.",
+      "sortOrder": 33
+    },
+    {
+      "category": "starter_pack",
+      "name": "02 ESSENTIAL",
+      "code": "02",
+      "handle": null,
+      "skuRetail": null,
+      "skuAffiliate": null,
+      "skuInfluencer": null,
+      "skuLoyalty": null,
+      "pv": null,
+      "gv": 250,
+      "bv": 150,
+      "itemCount": 19,
+      "scanner": false,
+      "affiliateValue": 475.0,
+      "contents": [
+        {
+          "item": "V-ITAREN",
+          "qty": 1
+        },
+        {
+          "item": "V-ORGANEX",
+          "qty": 1
+        },
+        {
+          "item": "V-ITADOL",
+          "qty": 1
+        },
+        {
+          "item": "V-CURCUMAX",
+          "qty": 1
+        },
+        {
+          "item": "V-FORTYFLORA",
+          "qty": 1
+        },
+        {
+          "item": "V-NEUROKAFE",
+          "qty": 1
+        },
+        {
+          "item": "V-LOVEKAFE",
+          "qty": 1
+        },
+        {
+          "item": "V-TEDETOX",
+          "qty": 7
+        },
+        {
+          "item": "V-OMEGA 3",
+          "qty": 1
+        },
+        {
+          "item": "V-NITRO",
+          "qty": 1
+        },
+        {
+          "item": "V-DAILY",
+          "qty": 1
+        },
+        {
+          "item": "V-GLUTATION PLUS",
+          "qty": 1
+        },
+        {
+          "item": "S-BALANCE",
+          "qty": 1
+        }
+      ],
+      "retailPrice": 330.0,
+      "affiliatePrice": 330.0,
+      "influencerPrice": 330.0,
+      "loyaltyPrice": 330.0,
+      "priceNote": "Official US starter pack price on every tier. The $29.99 annual Preferred Member membership is not included.",
+      "sortOrder": 34
+    },
+    {
+      "category": "starter_pack",
+      "name": "03 PREMIUM",
+      "code": "03",
+      "handle": null,
+      "skuRetail": null,
+      "skuAffiliate": null,
+      "skuInfluencer": null,
+      "skuLoyalty": null,
+      "pv": null,
+      "gv": 500,
+      "bv": 300,
+      "itemCount": 36,
+      "scanner": false,
+      "affiliateValue": 944.0,
+      "contents": [
+        {
+          "item": "V-ITAREN",
+          "qty": 2
+        },
+        {
+          "item": "V-ORGANEX",
+          "qty": 1
+        },
+        {
+          "item": "V-ITALAY",
+          "qty": 1
+        },
+        {
+          "item": "V-ITALBOOST",
+          "qty": 1
+        },
+        {
+          "item": "V-ASCULAX",
+          "qty": 2
+        },
+        {
+          "item": "V-GLUTATION",
+          "qty": 1
+        },
+        {
+          "item": "V-ITADOL",
+          "qty": 1
+        },
+        {
+          "item": "V-CURCUMAX",
+          "qty": 1
+        },
+        {
+          "item": "V-FORTYFLORA",
+          "qty": 1
+        },
+        {
+          "item": "V-NEUROKAFE",
+          "qty": 1
+        },
+        {
+          "item": "V-THERMOKAFE",
+          "qty": 1
+        },
+        {
+          "item": "V-LOVEKAFE",
+          "qty": 1
+        },
+        {
+          "item": "V-TEDETOX",
+          "qty": 12
+        },
+        {
+          "item": "V-OMEGA 3",
+          "qty": 1
+        },
+        {
+          "item": "VITALPRO",
+          "qty": 1
+        },
+        {
+          "item": "V-NITRO",
+          "qty": 2
+        },
+        {
+          "item": "V-NRGY",
+          "qty": 1
+        },
+        {
+          "item": "V-DAILY",
+          "qty": 2
+        },
+        {
+          "item": "V-GLUTATION PLUS",
+          "qty": 2
+        },
+        {
+          "item": "S-BALANCE",
+          "qty": 1
+        }
+      ],
+      "retailPrice": 630.0,
+      "affiliatePrice": 630.0,
+      "influencerPrice": 630.0,
+      "loyaltyPrice": 630.0,
+      "priceNote": "Official US starter pack price on every tier. The $29.99 annual Preferred Member membership is not included.",
+      "sortOrder": 35
+    },
+    {
+      "category": "starter_pack",
+      "name": "04 ELITE",
+      "code": "04",
+      "handle": null,
+      "skuRetail": null,
+      "skuAffiliate": null,
+      "skuInfluencer": null,
+      "skuLoyalty": null,
+      "pv": null,
+      "gv": 1000,
+      "bv": 600,
+      "itemCount": 81,
+      "scanner": false,
+      "affiliateValue": 2225.0,
+      "contents": [
+        {
+          "item": "V-ITAREN",
+          "qty": 3
+        },
+        {
+          "item": "V-ORGANEX",
+          "qty": 3
+        },
+        {
+          "item": "V-ITALAY",
+          "qty": 3
+        },
+        {
+          "item": "V-ITALBOOST",
+          "qty": 3
+        },
+        {
+          "item": "V-ASCULAX",
+          "qty": 3
+        },
+        {
+          "item": "V-GLUTATION",
+          "qty": 2
+        },
+        {
+          "item": "V-ITADOL",
+          "qty": 3
+        },
+        {
+          "item": "V-CONTROL",
+          "qty": 3
+        },
+        {
+          "item": "V-CURCUMAX",
+          "qty": 3
+        },
+        {
+          "item": "V-FORTYFLORA",
+          "qty": 3
+        },
+        {
+          "item": "V-LATTEKAFE",
+          "qty": 1
+        },
+        {
+          "item": "V-NEUROKAFE",
+          "qty": 1
+        },
+        {
+          "item": "V-THERMOKAFE",
+          "qty": 1
+        },
+        {
+          "item": "V-LOVEKAFE",
+          "qty": 1
+        },
+        {
+          "item": "V-TEDETOX",
+          "qty": 20
+        },
+        {
+          "item": "V-OMEGA 3",
+          "qty": 2
+        },
+        {
+          "item": "VITALPRO",
+          "qty": 1
+        },
+        {
+          "item": "V-NITRO",
+          "qty": 2
+        },
+        {
+          "item": "V-NRGY",
+          "qty": 2
+        },
+        {
+          "item": "VITALAGE COLLAGEN",
+          "qty": 1
+        },
+        {
+          "item": "SMARTBIOTICS",
+          "qty": 2
+        },
+        {
+          "item": "DFENZ",
+          "qty": 2
+        },
+        {
+          "item": "GENIUS SHAKE",
+          "qty": 2
+        },
+        {
+          "item": "V-DAILY",
+          "qty": 2
+        },
+        {
+          "item": "V-GLUTATION PLUS",
+          "qty": 2
+        },
+        {
+          "item": "S-BALANCE",
+          "qty": 3
+        },
+        {
+          "item": "NOURISH+",
+          "qty": 1
+        },
+        {
+          "item": "PERFORMANCE+",
+          "qty": 2
+        },
+        {
+          "item": "V-PRIME",
+          "qty": 2
+        },
+        {
+          "item": "V-HARMONY",
+          "qty": 2
+        }
+      ],
+      "retailPrice": 1240.0,
+      "affiliatePrice": 1240.0,
+      "influencerPrice": 1240.0,
+      "loyaltyPrice": 1240.0,
+      "priceNote": "Official US starter pack price on every tier. The $29.99 annual Preferred Member membership is not included.",
+      "sortOrder": 36
+    },
+    {
+      "category": "starter_pack",
+      "name": "05 ULTRA + SCANNER",
+      "code": "05",
+      "handle": null,
+      "skuRetail": null,
+      "skuAffiliate": null,
+      "skuInfluencer": null,
+      "skuLoyalty": null,
+      "pv": null,
+      "gv": 1000,
+      "bv": 600,
+      "itemCount": 86,
+      "scanner": true,
+      "affiliateValue": 1942.5,
+      "contents": [
+        {
+          "item": "V-ITAREN",
+          "qty": 2
+        },
+        {
+          "item": "V-ORGANEX",
+          "qty": 2
+        },
+        {
+          "item": "V-ITALAY",
+          "qty": 2
+        },
+        {
+          "item": "V-ITALBOOST",
+          "qty": 2
+        },
+        {
+          "item": "V-ASCULAX",
+          "qty": 2
+        },
+        {
+          "item": "V-GLUTATION",
+          "qty": 2
+        },
+        {
+          "item": "V-ITADOL",
+          "qty": 2
+        },
+        {
+          "item": "V-CONTROL",
+          "qty": 2
+        },
+        {
+          "item": "V-CURCUMAX",
+          "qty": 2
+        },
+        {
+          "item": "V-FORTYFLORA",
+          "qty": 2
+        },
+        {
+          "item": "V-LATTEKAFE",
+          "qty": 1
+        },
+        {
+          "item": "V-NEUROKAFE",
+          "qty": 1
+        },
+        {
+          "item": "V-THERMOKAFE",
+          "qty": 1
+        },
+        {
+          "item": "V-LOVEKAFE",
+          "qty": 1
+        },
+        {
+          "item": "V-TEDETOX",
+          "qty": 40
+        },
+        {
+          "item": "V-OMEGA 3",
+          "qty": 2
+        },
+        {
+          "item": "VITALPRO",
+          "qty": 1
+        },
+        {
+          "item": "V-NITRO",
+          "qty": 2
+        },
+        {
+          "item": "V-NRGY",
+          "qty": 2
+        },
+        {
+          "item": "VITALAGE COLLAGEN",
+          "qty": 1
+        },
+        {
+          "item": "SMARTBIOTICS",
+          "qty": 2
+        },
+        {
+          "item": "DFENZ",
+          "qty": 2
+        },
+        {
+          "item": "GENIUS SHAKE",
+          "qty": 2
+        },
+        {
+          "item": "V-DAILY",
+          "qty": 2
+        },
+        {
+          "item": "V-GLUTATION PLUS",
+          "qty": 1
+        },
+        {
+          "item": "S-BALANCE",
+          "qty": 1
+        },
+        {
+          "item": "NOURISH+",
+          "qty": 1
+        },
+        {
+          "item": "PERFORMANCE+",
+          "qty": 1
+        },
+        {
+          "item": "V-PRIME",
+          "qty": 1
+        },
+        {
+          "item": "V-HARMONY",
+          "qty": 1
+        }
+      ],
+      "retailPrice": 1240.0,
+      "affiliatePrice": 1240.0,
+      "influencerPrice": 1240.0,
+      "loyaltyPrice": 1240.0,
+      "priceNote": "Official US starter pack price on every tier. The $29.99 annual Preferred Member membership is not included. This pack includes a scanner.",
+      "sortOrder": 37
+    },
+    {
+      "category": "bundle",
+      "name": "IMMUNITY PACK PLUS \u2013 USA",
+      "code": null,
+      "handle": "immunity-pack-plus-usa",
+      "skuRetail": "16122026303",
+      "skuAffiliate": "16122026303",
+      "skuInfluencer": "16122026303",
+      "skuLoyalty": null,
+      "pv": null,
+      "gv": null,
+      "bv": null,
+      "itemCount": 7,
+      "scanner": false,
+      "affiliateValue": null,
+      "contents": [
+        {
+          "item": "V-ITALBOOST",
+          "qty": 1
+        },
+        {
+          "item": "V-CURCUMAX",
+          "qty": 1
+        },
+        {
+          "item": "V-DAILY SACHET",
+          "qty": 1
+        },
+        {
+          "item": "V-GLUTATION PLUS",
+          "qty": 1
+        },
+        {
+          "item": "D-FENZ KIDS",
+          "qty": 1
+        },
+        {
+          "item": "V-NITRO",
+          "qty": 1
+        },
+        {
+          "item": "V-ITADOL",
+          "qty": 1
+        }
+      ],
+      "retailPrice": 315.0,
+      "affiliatePrice": 210.0,
+      "influencerPrice": 315.0,
+      "loyaltyPrice": null,
+      "priceNote": "No Loyalty price on Shopify bundles.",
+      "sortOrder": 38
+    },
+    {
+      "category": "bundle",
+      "name": "IMMUNITY COMPLETE PACK \u2013 USA",
+      "code": null,
+      "handle": "immunity-complete-pack-usa",
+      "skuRetail": "16122026202",
+      "skuAffiliate": "16122026202",
+      "skuInfluencer": "16122026202",
+      "skuLoyalty": null,
+      "pv": null,
+      "gv": null,
+      "bv": null,
+      "itemCount": 5,
+      "scanner": false,
+      "affiliateValue": null,
+      "contents": [
+        {
+          "item": "V-ITALBOOST",
+          "qty": 1
+        },
+        {
+          "item": "V-CURCUMAX",
+          "qty": 1
+        },
+        {
+          "item": "V-DAILY SACHET",
+          "qty": 1
+        },
+        {
+          "item": "V-GLUTATION PLUS",
+          "qty": 1
+        },
+        {
+          "item": "D-FENZ KIDS",
+          "qty": 1
+        }
+      ],
+      "retailPrice": 225.0,
+      "affiliatePrice": 150.0,
+      "influencerPrice": 225.0,
+      "loyaltyPrice": null,
+      "priceNote": "No Loyalty price on Shopify bundles.",
+      "sortOrder": 39
+    },
+    {
+      "category": "bundle",
+      "name": "BASIC IMMUNITY PACK \u2013 USA",
+      "code": null,
+      "handle": "basic-immunity-pack-usa",
+      "skuRetail": "16122026101",
+      "skuAffiliate": "16122026101",
+      "skuInfluencer": "16122026101",
+      "skuLoyalty": null,
+      "pv": null,
+      "gv": null,
+      "bv": null,
+      "itemCount": 3,
+      "scanner": false,
+      "affiliateValue": null,
+      "contents": [
+        {
+          "item": "V-ITALBOOST",
+          "qty": 1
+        },
+        {
+          "item": "V-CURCUMAX",
+          "qty": 1
+        },
+        {
+          "item": "V-DAILY SACHET",
+          "qty": 1
+        }
+      ],
+      "retailPrice": 127.5,
+      "affiliatePrice": 85.0,
+      "influencerPrice": 127.5,
+      "loyaltyPrice": null,
+      "priceNote": "No Loyalty price on Shopify bundles.",
+      "sortOrder": 40
+    },
+    {
+      "category": "bundle",
+      "name": "VITAL CORE -20% WOMEN'S EDITION",
+      "code": null,
+      "handle": "vital-core-20-womens-edition",
+      "skuRetail": "1708202632",
+      "skuAffiliate": "1708202632",
+      "skuInfluencer": "1708202632",
+      "skuLoyalty": null,
+      "pv": null,
+      "gv": null,
+      "bv": null,
+      "itemCount": 10,
+      "scanner": false,
+      "affiliateValue": null,
+      "contents": [
+        {
+          "item": "NOURISH+",
+          "qty": 2
+        },
+        {
+          "item": "V-THERMOKAFE",
+          "qty": 1
+        },
+        {
+          "item": "V-CONTROL",
+          "qty": 1
+        },
+        {
+          "item": "V-NITRO",
+          "qty": 1
+        },
+        {
+          "item": "V-HARMONY",
+          "qty": 1
+        },
+        {
+          "item": "PERFORMANCE+",
+          "qty": 1
+        },
+        {
+          "item": "V-GLUTATION PLUS",
+          "qty": 1
+        },
+        {
+          "item": "DUFFEL BAG",
+          "qty": 1
+        },
+        {
+          "item": "VITAL CORE BOX",
+          "qty": 1
+        }
+      ],
+      "retailPrice": 312.0,
+      "affiliatePrice": 208.0,
+      "influencerPrice": 312.0,
+      "loyaltyPrice": null,
+      "priceNote": "No Loyalty price on Shopify bundles.",
+      "sortOrder": 41
+    },
+    {
+      "category": "bundle",
+      "name": "VITAL CORE -20% MEN'S EDITION",
+      "code": null,
+      "handle": "vital-core-20-mens-edition",
+      "skuRetail": "17082026",
+      "skuAffiliate": "17082026",
+      "skuInfluencer": "17082026",
+      "skuLoyalty": null,
+      "pv": null,
+      "gv": null,
+      "bv": null,
+      "itemCount": 10,
+      "scanner": false,
+      "affiliateValue": null,
+      "contents": [
+        {
+          "item": "NOURISH+",
+          "qty": 2
+        },
+        {
+          "item": "V-THERMOKAFE",
+          "qty": 1
+        },
+        {
+          "item": "V-CONTROL",
+          "qty": 1
+        },
+        {
+          "item": "V-NITRO",
+          "qty": 1
+        },
+        {
+          "item": "V-PRIME",
+          "qty": 1
+        },
+        {
+          "item": "PERFORMANCE+",
+          "qty": 1
+        },
+        {
+          "item": "V-GLUTATION PLUS",
+          "qty": 1
+        },
+        {
+          "item": "DUFFEL BAG",
+          "qty": 1
+        },
+        {
+          "item": "VITAL CORE BOX",
+          "qty": 1
+        }
+      ],
+      "retailPrice": 312.0,
+      "affiliatePrice": 208.0,
+      "influencerPrice": 312.0,
+      "loyaltyPrice": null,
+      "priceNote": "No Loyalty price on Shopify bundles.",
+      "sortOrder": 42
+    },
+    {
+      "category": "bundle",
+      "name": "BEAUTY SHOT -20%",
+      "code": null,
+      "handle": "beauty-shot-20",
+      "skuRetail": "14122026449",
+      "skuAffiliate": "14122026449",
+      "skuInfluencer": "14122026449",
+      "skuLoyalty": null,
+      "pv": null,
+      "gv": null,
+      "bv": null,
+      "itemCount": 9,
+      "scanner": false,
+      "affiliateValue": null,
+      "contents": [
+        {
+          "item": "V-TEDETOX",
+          "qty": 2
+        },
+        {
+          "item": "V-DAILY SACHET",
+          "qty": 1
+        },
+        {
+          "item": "VITALAGE COLLAGEN",
+          "qty": 1
+        },
+        {
+          "item": "V-OMEGA 3",
+          "qty": 1
+        },
+        {
+          "item": "V-HARMONY",
+          "qty": 1
+        },
+        {
+          "item": "V-GLUTATION PLUS",
+          "qty": 1
+        },
+        {
+          "item": "VITAL WOMEN TUMBLER",
+          "qty": 1
+        },
+        {
+          "item": "BEAUTY SHOT BOX",
+          "qty": 1
+        }
+      ],
+      "retailPrice": 240.0,
+      "affiliatePrice": 160.0,
+      "influencerPrice": 240.0,
+      "loyaltyPrice": null,
+      "priceNote": "No Loyalty price on Shopify bundles.",
+      "sortOrder": 43
+    },
+    {
+      "category": "bundle",
+      "name": "SUPER NUTRITION KIT -20%",
+      "code": null,
+      "handle": "super-nutrition-kit-20",
+      "skuRetail": "14122026042",
+      "skuAffiliate": "14122026042",
+      "skuInfluencer": "14122026042",
+      "skuLoyalty": null,
+      "pv": null,
+      "gv": null,
+      "bv": null,
+      "itemCount": 9,
+      "scanner": false,
+      "affiliateValue": null,
+      "contents": [
+        {
+          "item": "GENIUS SHAKE",
+          "qty": 3
+        },
+        {
+          "item": "D-FENZ",
+          "qty": 2
+        },
+        {
+          "item": "SMART BIOTICS",
+          "qty": 2
+        },
+        {
+          "item": "TUMBLER",
+          "qty": 1
+        },
+        {
+          "item": "SUPER NUTRITION KIT BOX",
+          "qty": 1
+        }
+      ],
+      "retailPrice": 270.0,
+      "affiliatePrice": 180.0,
+      "influencerPrice": 270.0,
+      "loyaltyPrice": null,
+      "priceNote": "No Loyalty price on Shopify bundles.",
+      "sortOrder": 44
+    },
+    {
+      "category": "bundle",
+      "name": "DREAM PACK VITAL 360",
+      "code": null,
+      "handle": "dream-pack-vital-360",
+      "skuRetail": "11122026163",
+      "skuAffiliate": "11122026163",
+      "skuInfluencer": null,
+      "skuLoyalty": null,
+      "pv": null,
+      "gv": null,
+      "bv": null,
+      "itemCount": 11,
+      "scanner": false,
+      "affiliateValue": null,
+      "contents": [
+        {
+          "item": "SMART BIOTICS",
+          "qty": 3
+        },
+        {
+          "item": "D-FENZ",
+          "qty": 3
+        },
+        {
+          "item": "GENIUS SHAKE",
+          "qty": 3
+        },
+        {
+          "item": "S-BALANCE",
+          "qty": 1
+        },
+        {
+          "item": "V-GLUTATION PLUS",
+          "qty": 1
+        }
+      ],
+      "retailPrice": 367.5,
+      "affiliatePrice": 245.0,
+      "influencerPrice": null,
+      "loyaltyPrice": null,
+      "priceNote": "No Influencer price on the Shopify listing. Loyalty is N/A for bundles.",
+      "sortOrder": 45
+    },
+    {
+      "category": "bundle",
+      "name": "NEST VITAL 360",
+      "code": null,
+      "handle": "nest-vital-360",
+      "skuRetail": "11122026213",
+      "skuAffiliate": "11122026213",
+      "skuInfluencer": null,
+      "skuLoyalty": null,
+      "pv": null,
+      "gv": null,
+      "bv": null,
+      "itemCount": 9,
+      "scanner": false,
+      "affiliateValue": null,
+      "contents": [
+        {
+          "item": "V-OMEGA 3",
+          "qty": 3
+        },
+        {
+          "item": "V-DAILY",
+          "qty": 2
+        },
+        {
+          "item": "V-GLUTATION PLUS",
+          "qty": 2
+        },
+        {
+          "item": "V-ITALBOOST",
+          "qty": 2
+        }
+      ],
+      "retailPrice": 285.0,
+      "affiliatePrice": 190.0,
+      "influencerPrice": null,
+      "loyaltyPrice": null,
+      "priceNote": "No Influencer price on the Shopify listing. Loyalty is N/A for bundles.",
+      "sortOrder": 46
+    },
+    {
+      "category": "bundle",
+      "name": "KAFE VITAL 360",
+      "code": null,
+      "handle": "kafe-vital-360",
+      "skuRetail": "11122026946",
+      "skuAffiliate": "11122026946",
+      "skuInfluencer": null,
+      "skuLoyalty": null,
+      "pv": null,
+      "gv": null,
+      "bv": null,
+      "itemCount": 9,
+      "scanner": false,
+      "affiliateValue": null,
+      "contents": [
+        {
+          "item": "V-THERMOKAFE",
+          "qty": 2
+        },
+        {
+          "item": "V-NEUROKAFE",
+          "qty": 2
+        },
+        {
+          "item": "V-LATTEKAFE",
+          "qty": 2
+        },
+        {
+          "item": "V-LOVKAFE",
+          "qty": 2
+        },
+        {
+          "item": "V-NRGY",
+          "qty": 1
+        }
+      ],
+      "retailPrice": 330.0,
+      "affiliatePrice": 220.0,
+      "influencerPrice": null,
+      "loyaltyPrice": null,
+      "priceNote": "No Influencer price on the Shopify listing. Loyalty is N/A for bundles.",
+      "sortOrder": 47
+    },
+    {
+      "category": "bundle",
+      "name": "DRIVE VITAL 360",
+      "code": null,
+      "handle": "drive-vital-360",
+      "skuRetail": "11122026851",
+      "skuAffiliate": "11122026851",
+      "skuInfluencer": null,
+      "skuLoyalty": null,
+      "pv": null,
+      "gv": null,
+      "bv": null,
+      "itemCount": 12,
+      "scanner": false,
+      "affiliateValue": null,
+      "contents": [
+        {
+          "item": "V-TEDETOX",
+          "qty": 4
+        },
+        {
+          "item": "V-GLUTATION PLUS",
+          "qty": 2
+        },
+        {
+          "item": "V-CONTROL",
+          "qty": 1
+        },
+        {
+          "item": "S-BALANCE",
+          "qty": 1
+        },
+        {
+          "item": "V-OMEGA 3",
+          "qty": 1
+        },
+        {
+          "item": "V-ORGANEX",
+          "qty": 1
+        },
+        {
+          "item": "V-DAILY",
+          "qty": 1
+        },
+        {
+          "item": "V-THERMOKAFE",
+          "qty": 1
+        }
+      ],
+      "retailPrice": 285.0,
+      "affiliatePrice": 190.0,
+      "influencerPrice": null,
+      "loyaltyPrice": null,
+      "priceNote": "No Influencer price on the Shopify listing. Loyalty is N/A for bundles.",
+      "sortOrder": 48
+    },
+    {
+      "category": "bundle",
+      "name": "VITAL 4 CAPSULES X DETOX",
+      "code": null,
+      "handle": "vital-4-capsules-x-detox-1",
+      "skuRetail": "08122026935",
+      "skuAffiliate": "08122026935",
+      "skuInfluencer": null,
+      "skuLoyalty": null,
+      "pv": null,
+      "gv": null,
+      "bv": null,
+      "itemCount": 7,
+      "scanner": false,
+      "affiliateValue": null,
+      "contents": [
+        {
+          "item": "V-NITRO",
+          "qty": 1
+        },
+        {
+          "item": "V-OMEGA 3",
+          "qty": 1
+        },
+        {
+          "item": "V-DAILY SACHET",
+          "qty": 1
+        },
+        {
+          "item": "V-GLUTATION",
+          "qty": 1
+        },
+        {
+          "item": "V-ITAREN",
+          "qty": 1
+        },
+        {
+          "item": "V-ORGANEX",
+          "qty": 1
+        },
+        {
+          "item": "V-TEDETOX",
+          "qty": 1
+        }
+      ],
+      "retailPrice": 330.0,
+      "affiliatePrice": 220.0,
+      "influencerPrice": null,
+      "loyaltyPrice": null,
+      "priceNote": "No Influencer price on the Shopify listing. Loyalty is N/A for bundles.",
+      "sortOrder": 49
+    },
+    {
+      "category": "bundle",
+      "name": "VITAL 4 DROPS X DETOX",
+      "code": null,
+      "handle": "vital-4-drops-x-detox-1",
+      "skuRetail": "08122026718",
+      "skuAffiliate": "08122026718",
+      "skuInfluencer": null,
+      "skuLoyalty": null,
+      "pv": null,
+      "gv": null,
+      "bv": null,
+      "itemCount": 7,
+      "scanner": false,
+      "affiliateValue": null,
+      "contents": [
+        {
+          "item": "V-NITRO",
+          "qty": 1
+        },
+        {
+          "item": "V-OMEGA 3",
+          "qty": 1
+        },
+        {
+          "item": "V-DAILY SACHET",
+          "qty": 1
+        },
+        {
+          "item": "V-GLUTATION PLUS",
+          "qty": 1
+        },
+        {
+          "item": "V-ITAREN",
+          "qty": 1
+        },
+        {
+          "item": "V-ORGANEX",
+          "qty": 1
+        },
+        {
+          "item": "V-TEDETOX",
+          "qty": 1
+        }
+      ],
+      "retailPrice": 330.0,
+      "affiliatePrice": 220.0,
+      "influencerPrice": null,
+      "loyaltyPrice": null,
+      "priceNote": "No Influencer price on the Shopify listing. Loyalty is N/A for bundles.",
+      "sortOrder": 50
+    },
+    {
+      "category": "bundle",
+      "name": "VITAL 4 CAPSULES",
+      "code": null,
+      "handle": "vital-4-capsules-1",
+      "skuRetail": "08122026546",
+      "skuAffiliate": "08122026546",
+      "skuInfluencer": null,
+      "skuLoyalty": null,
+      "pv": null,
+      "gv": null,
+      "bv": null,
+      "itemCount": 4,
+      "scanner": false,
+      "affiliateValue": null,
+      "contents": [
+        {
+          "item": "V-NITRO",
+          "qty": 1
+        },
+        {
+          "item": "V-OMEGA 3",
+          "qty": 1
+        },
+        {
+          "item": "V-DAILY SACHET",
+          "qty": 1
+        },
+        {
+          "item": "V-GLUTATION",
+          "qty": 1
+        }
+      ],
+      "retailPrice": 238.5,
+      "affiliatePrice": 159.0,
+      "influencerPrice": null,
+      "loyaltyPrice": null,
+      "priceNote": "No Influencer price on the Shopify listing. Loyalty is N/A for bundles.",
+      "sortOrder": 51
+    },
+    {
+      "category": "bundle",
+      "name": "VITAL 4 DROPS",
+      "code": null,
+      "handle": "vital-4-drops-1",
+      "skuRetail": "08122026273",
+      "skuAffiliate": "08122026273",
+      "skuInfluencer": null,
+      "skuLoyalty": null,
+      "pv": null,
+      "gv": null,
+      "bv": null,
+      "itemCount": 4,
+      "scanner": false,
+      "affiliateValue": null,
+      "contents": [
+        {
+          "item": "V-NITRO",
+          "qty": 1
+        },
+        {
+          "item": "V-OMEGA 3",
+          "qty": 1
+        },
+        {
+          "item": "V-DAILY SACHET",
+          "qty": 1
+        },
+        {
+          "item": "V-GLUTATION PLUS",
+          "qty": 1
+        }
+      ],
+      "retailPrice": 238.5,
+      "affiliatePrice": 159.0,
+      "influencerPrice": null,
+      "loyaltyPrice": null,
+      "priceNote": "No Influencer price on the Shopify listing. Loyalty is N/A for bundles.",
+      "sortOrder": 52
+    },
+    {
+      "category": "bundle",
+      "name": "GETTING READY FOR CHRISTMAS",
+      "code": null,
+      "handle": "christmas-coffee-copia",
+      "skuRetail": "26112026012",
+      "skuAffiliate": "26112026012",
+      "skuInfluencer": null,
+      "skuLoyalty": null,
+      "pv": null,
+      "gv": null,
+      "bv": null,
+      "itemCount": 7,
+      "scanner": false,
+      "affiliateValue": null,
+      "contents": [
+        {
+          "item": "V-TEDETOX",
+          "qty": 2
+        },
+        {
+          "item": "V-FORTYFLORA",
+          "qty": 2
+        },
+        {
+          "item": "V-ORGANEX",
+          "qty": 1
+        },
+        {
+          "item": "V-ITAREN",
+          "qty": 1
+        },
+        {
+          "item": "V-CONTROL",
+          "qty": 1
+        }
+      ],
+      "retailPrice": 165.0,
+      "affiliatePrice": 110.0,
+      "influencerPrice": null,
+      "loyaltyPrice": null,
+      "priceNote": "No Influencer price on the Shopify listing. Loyalty is N/A for bundles.",
+      "sortOrder": 53
+    },
+    {
+      "category": "bundle",
+      "name": "SHINE THIS CHRISTMAS",
+      "code": null,
+      "handle": "brilla-en-navidad",
+      "skuRetail": "30112026102",
+      "skuAffiliate": "30112026102",
+      "skuInfluencer": null,
+      "skuLoyalty": null,
+      "pv": null,
+      "gv": null,
+      "bv": null,
+      "itemCount": 5,
+      "scanner": false,
+      "affiliateValue": null,
+      "contents": [
+        {
+          "item": "VITALAGE COLLAGEN",
+          "qty": 1
+        },
+        {
+          "item": "V-GLUTATION PLUS",
+          "qty": 1
+        },
+        {
+          "item": "V-OMEGA 3",
+          "qty": 1
+        },
+        {
+          "item": "V-DAILY SACHET",
+          "qty": 1
+        },
+        {
+          "item": "V-NOURISH",
+          "qty": 1
+        }
+      ],
+      "retailPrice": 277.5,
+      "affiliatePrice": 185.0,
+      "influencerPrice": null,
+      "loyaltyPrice": null,
+      "priceNote": "No Influencer price on the Shopify listing. Loyalty is N/A for bundles.",
+      "sortOrder": 54
+    },
+    {
+      "category": "bundle",
+      "name": "CHRISTMAS COFFEE",
+      "code": null,
+      "handle": "cafe-navideno",
+      "skuRetail": "30112026352",
+      "skuAffiliate": "30112026352",
+      "skuInfluencer": null,
+      "skuLoyalty": null,
+      "pv": null,
+      "gv": null,
+      "bv": null,
+      "itemCount": 7,
+      "scanner": false,
+      "affiliateValue": null,
+      "contents": [
+        {
+          "item": "V-THERMOKAFE",
+          "qty": 2
+        },
+        {
+          "item": "V-NEUROKAFE",
+          "qty": 2
+        },
+        {
+          "item": "V-LOVKAFE",
+          "qty": 2
+        },
+        {
+          "item": "V-LATTEKAFE",
+          "qty": 1
+        }
+      ],
+      "retailPrice": 307.5,
+      "affiliatePrice": 205.0,
+      "influencerPrice": null,
+      "loyaltyPrice": null,
+      "priceNote": "No Influencer price on the Shopify listing. Loyalty is N/A for bundles.",
+      "sortOrder": 55
+    },
+    {
+      "category": "bundle",
+      "name": "Genesis Rising 10 Seat Table Reservation",
+      "code": null,
+      "handle": "genesis-forward-ten-tickets-bundle",
+      "skuRetail": null,
+      "skuAffiliate": null,
+      "skuInfluencer": null,
+      "skuLoyalty": null,
+      "pv": null,
+      "gv": null,
+      "bv": null,
+      "itemCount": null,
+      "scanner": false,
+      "affiliateValue": null,
+      "contents": [],
+      "retailPrice": 1390.0,
+      "affiliatePrice": null,
+      "influencerPrice": null,
+      "loyaltyPrice": null,
+      "priceNote": "Shopify lists one price for this bundle (no Customer / Preferred Member / Influencer split). Other tiers are N/A unless you enter a price.",
+      "sortOrder": 56
+    },
+    {
+      "category": "bundle",
+      "name": "BELLEZA 360",
+      "code": null,
+      "handle": "belleza-360",
+      "skuRetail": "05112026003",
+      "skuAffiliate": "05112026003",
+      "skuInfluencer": null,
+      "skuLoyalty": null,
+      "pv": null,
+      "gv": null,
+      "bv": null,
+      "itemCount": 4,
+      "scanner": false,
+      "affiliateValue": null,
+      "contents": [
+        {
+          "item": "VITALAGE COLLAGEN",
+          "qty": 1
+        },
+        {
+          "item": "V-GLUTATION PLUS",
+          "qty": 1
+        },
+        {
+          "item": "V-HARMONY",
+          "qty": 1
+        },
+        {
+          "item": "V-DAILY SACHET",
+          "qty": 1
+        }
+      ],
+      "retailPrice": 217.5,
+      "affiliatePrice": 145.0,
+      "influencerPrice": null,
+      "loyaltyPrice": null,
+      "priceNote": "No Influencer price on the Shopify listing. Loyalty is N/A for bundles.",
+      "sortOrder": 57
+    },
+    {
+      "category": "bundle",
+      "name": "SLIM KIT",
+      "code": null,
+      "handle": "slim-kit",
+      "skuRetail": "05112026002",
+      "skuAffiliate": "05112026002",
+      "skuInfluencer": null,
+      "skuLoyalty": null,
+      "pv": null,
+      "gv": null,
+      "bv": null,
+      "itemCount": 7,
+      "scanner": false,
+      "affiliateValue": null,
+      "contents": [
+        {
+          "item": "V-TEDETOX",
+          "qty": 4
+        },
+        {
+          "item": "S-BALANCE",
+          "qty": 1
+        },
+        {
+          "item": "V-CONTROL",
+          "qty": 1
+        },
+        {
+          "item": "V-THERMOKAFE",
+          "qty": 1
+        }
+      ],
+      "retailPrice": 150.0,
+      "affiliatePrice": 100.0,
+      "influencerPrice": null,
+      "loyaltyPrice": null,
+      "priceNote": "No Influencer price on the Shopify listing. Loyalty is N/A for bundles.",
+      "sortOrder": 58
+    },
+    {
+      "category": "bundle",
+      "name": "FITNESS KIT",
+      "code": null,
+      "handle": "fitness-kit",
+      "skuRetail": "05112026001",
+      "skuAffiliate": "05112026001",
+      "skuInfluencer": null,
+      "skuLoyalty": null,
+      "pv": null,
+      "gv": null,
+      "bv": null,
+      "itemCount": 4,
+      "scanner": false,
+      "affiliateValue": null,
+      "contents": [
+        {
+          "item": "NOURISH+",
+          "qty": 1
+        },
+        {
+          "item": "PERFORMANCE+",
+          "qty": 1
+        },
+        {
+          "item": "V-CONTROL",
+          "qty": 1
+        },
+        {
+          "item": "V-NRGY",
+          "qty": 1
+        }
+      ],
+      "retailPrice": 195.0,
+      "affiliatePrice": 130.0,
+      "influencerPrice": null,
+      "loyaltyPrice": null,
+      "priceNote": "No Influencer price on the Shopify listing. Loyalty is N/A for bundles.",
+      "sortOrder": 59
+    },
+    {
+      "category": "bundle",
+      "name": "BEAUTY SHOT + VW UNIVERSITY",
+      "code": null,
+      "handle": "beauty-shot-1",
+      "skuRetail": "30092026462",
+      "skuAffiliate": "30092026462",
+      "skuInfluencer": null,
+      "skuLoyalty": null,
+      "pv": null,
+      "gv": null,
+      "bv": null,
+      "itemCount": 8,
+      "scanner": false,
+      "affiliateValue": null,
+      "contents": [
+        {
+          "item": "V-TEDETOX SPRING EDITION",
+          "qty": 2
+        },
+        {
+          "item": "V-DAILY SACHET",
+          "qty": 1
+        },
+        {
+          "item": "VITALAGE COLLAGEN",
+          "qty": 1
+        },
+        {
+          "item": "V-OMEGA 3",
+          "qty": 1
+        },
+        {
+          "item": "V-HARMONY",
+          "qty": 1
+        },
+        {
+          "item": "V-GLUTATION PLUS",
+          "qty": 1
+        },
+        {
+          "item": "Vital Women Cup",
+          "qty": 1
+        }
+      ],
+      "retailPrice": 240.0,
+      "affiliatePrice": 160.0,
+      "influencerPrice": null,
+      "loyaltyPrice": null,
+      "priceNote": "No Influencer price on the Shopify listing. Loyalty is N/A for bundles.",
+      "sortOrder": 60
+    },
+    {
+      "category": "bundle",
+      "name": "THE SPRING RENEWAL: 6 V-TEDETOX LIMITED EDITION",
+      "code": null,
+      "handle": "6-week-v-tedetox-bundle-limited-edition",
+      "skuRetail": "070420261022",
+      "skuAffiliate": "070420261022",
+      "skuInfluencer": "070420261022",
+      "skuLoyalty": null,
+      "pv": null,
+      "gv": null,
+      "bv": null,
+      "itemCount": null,
+      "scanner": false,
+      "affiliateValue": null,
+      "contents": [],
+      "retailPrice": 120.0,
+      "affiliatePrice": 60.0,
+      "influencerPrice": 15.6,
+      "loyaltyPrice": null,
+      "priceNote": "No Loyalty price on Shopify bundles.",
+      "sortOrder": 61
+    },
+    {
+      "category": "bundle",
+      "name": "RADIANCE PACK",
+      "code": null,
+      "handle": "radiance-pack",
+      "skuRetail": "160420265",
+      "skuAffiliate": "160420265",
+      "skuInfluencer": "160420265",
+      "skuLoyalty": null,
+      "pv": null,
+      "gv": null,
+      "bv": null,
+      "itemCount": 8,
+      "scanner": false,
+      "affiliateValue": null,
+      "contents": [
+        {
+          "item": "VITALAGE",
+          "qty": 1
+        },
+        {
+          "item": "V-GLUTATION PLUS",
+          "qty": 1
+        },
+        {
+          "item": "V-OMEGA 3",
+          "qty": 1
+        },
+        {
+          "item": "V-NOURISH",
+          "qty": 1
+        },
+        {
+          "item": "V-DAILY SACHET",
+          "qty": 1
+        },
+        {
+          "item": "V-TEDETOX LIMITED EDITION",
+          "qty": 3
+        }
+      ],
+      "retailPrice": 420.0,
+      "affiliatePrice": 210.0,
+      "influencerPrice": 210.0,
+      "loyaltyPrice": null,
+      "priceNote": "No Loyalty price on Shopify bundles.",
+      "sortOrder": 62
+    },
+    {
+      "category": "bundle",
+      "name": "EINSTEIN KIDS BUNDLE",
+      "code": null,
+      "handle": "einstein-kids-bundle",
+      "skuRetail": "1604202603",
+      "skuAffiliate": "1604202603",
+      "skuInfluencer": "1604202603",
+      "skuLoyalty": null,
+      "pv": null,
+      "gv": null,
+      "bv": null,
+      "itemCount": 3,
+      "scanner": false,
+      "affiliateValue": null,
+      "contents": [
+        {
+          "item": "GENIUS SHAKE",
+          "qty": 1
+        },
+        {
+          "item": "SMART BIOTICS",
+          "qty": 1
+        },
+        {
+          "item": "D-FENZ KIDS",
+          "qty": 1
+        }
+      ],
+      "retailPrice": 180.0,
+      "affiliatePrice": 90.0,
+      "influencerPrice": 45.0,
+      "loyaltyPrice": null,
+      "priceNote": "No Loyalty price on Shopify bundles.",
+      "sortOrder": 63
+    },
+    {
+      "category": "bundle",
+      "name": "LAUNCH V-TEDETOX LIMITED EDITION",
+      "code": null,
+      "handle": "launch-v-tedetox-limited-edition",
+      "skuRetail": "0704202610",
+      "skuAffiliate": "0704202610",
+      "skuInfluencer": "0704202610",
+      "skuLoyalty": null,
+      "pv": null,
+      "gv": null,
+      "bv": null,
+      "itemCount": null,
+      "scanner": false,
+      "affiliateValue": null,
+      "contents": [],
+      "retailPrice": 150.0,
+      "affiliatePrice": 100.0,
+      "influencerPrice": 26.0,
+      "loyaltyPrice": null,
+      "priceNote": "No Loyalty price on Shopify bundles.",
+      "sortOrder": 64
+    },
+    {
+      "category": "bundle",
+      "name": "PLAN V-TEDETOX (36)",
+      "code": null,
+      "handle": "plan-v-tedetox-36",
+      "skuRetail": "1703202606",
+      "skuAffiliate": "1703202604",
+      "skuInfluencer": "1703202605",
+      "skuLoyalty": null,
+      "pv": null,
+      "gv": null,
+      "bv": null,
+      "itemCount": 36,
+      "scanner": false,
+      "affiliateValue": null,
+      "contents": [
+        {
+          "item": "V-TEDETOX",
+          "qty": 36
+        }
+      ],
+      "retailPrice": 420.0,
+      "affiliatePrice": 280.0,
+      "influencerPrice": 93.6,
+      "loyaltyPrice": null,
+      "priceNote": "No Loyalty price on Shopify bundles.",
+      "sortOrder": 65
+    },
+    {
+      "category": "bundle",
+      "name": "PLAN V-TEDETOX (18)",
+      "code": null,
+      "handle": "plan-v-tedetox-18",
+      "skuRetail": "17032026",
+      "skuAffiliate": "1703202601",
+      "skuInfluencer": "1703202602",
+      "skuLoyalty": null,
+      "pv": null,
+      "gv": null,
+      "bv": null,
+      "itemCount": 18,
+      "scanner": false,
+      "affiliateValue": null,
+      "contents": [
+        {
+          "item": "V-TEDETOX",
+          "qty": 18
+        }
+      ],
+      "retailPrice": 202.5,
+      "affiliatePrice": 135.0,
+      "influencerPrice": 46.8,
+      "loyaltyPrice": null,
+      "priceNote": "No Loyalty price on Shopify bundles.",
+      "sortOrder": 66
+    },
+    {
+      "category": "bundle",
+      "name": "PLAN V-TEDETOX (12)",
+      "code": null,
+      "handle": "plan-v-tedetox-12",
+      "skuRetail": "17032026894",
+      "skuAffiliate": "17032026894",
+      "skuInfluencer": "17032026894",
+      "skuLoyalty": null,
+      "pv": null,
+      "gv": null,
+      "bv": null,
+      "itemCount": 12,
+      "scanner": false,
+      "affiliateValue": null,
+      "contents": [
+        {
+          "item": "V-TEDETOX",
+          "qty": 12
+        }
+      ],
+      "retailPrice": 120.0,
+      "affiliatePrice": 80.0,
+      "influencerPrice": 31.2,
+      "loyaltyPrice": null,
+      "priceNote": "No Loyalty price on Shopify bundles.",
+      "sortOrder": 67
+    },
+    {
+      "category": "bundle",
+      "name": "VX RESET BUNDLE",
+      "code": null,
+      "handle": "detox-basic-reset",
+      "skuRetail": "220248051115",
+      "skuAffiliate": "220248051115",
+      "skuInfluencer": "220248051115",
+      "skuLoyalty": null,
+      "pv": null,
+      "gv": null,
+      "bv": null,
+      "itemCount": null,
+      "scanner": false,
+      "affiliateValue": null,
+      "contents": [],
+      "retailPrice": 148.5,
+      "affiliatePrice": 99.0,
+      "influencerPrice": 21.7,
+      "loyaltyPrice": null,
+      "priceNote": "No Loyalty price on Shopify bundles.",
+      "sortOrder": 68
+    },
+    {
+      "category": "bundle",
+      "name": "METABOLIC ESSENTIALS BUNDLE",
+      "code": null,
+      "handle": "metabolic-essentials-bundle",
+      "skuRetail": "131205191116",
+      "skuAffiliate": "131205191116",
+      "skuInfluencer": "131205191116",
+      "skuLoyalty": null,
+      "pv": null,
+      "gv": null,
+      "bv": null,
+      "itemCount": null,
+      "scanner": false,
+      "affiliateValue": null,
+      "contents": [],
+      "retailPrice": 105.0,
+      "affiliatePrice": 70.0,
+      "influencerPrice": 17.7,
+      "loyaltyPrice": null,
+      "priceNote": "No Loyalty price on Shopify bundles.",
+      "sortOrder": 69
+    },
+    {
+      "category": "bundle",
+      "name": "DETOX ESSENTIALS BUNDLE",
+      "code": null,
+      "handle": "detox-essentials-bundle",
+      "skuRetail": "042405191117",
+      "skuAffiliate": "042405191117",
+      "skuInfluencer": "042405191117",
+      "skuLoyalty": null,
+      "pv": null,
+      "gv": null,
+      "bv": null,
+      "itemCount": 5,
+      "scanner": false,
+      "affiliateValue": null,
+      "contents": [
+        {
+          "item": "V-DAILY SACHET",
+          "qty": 1
+        },
+        {
+          "item": "V-TEDETOX",
+          "qty": 2
+        },
+        {
+          "item": "V-ORGANEX",
+          "qty": 1
+        },
+        {
+          "item": "V-ITAREN",
+          "qty": 1
+        }
+      ],
+      "retailPrice": 150.0,
+      "affiliatePrice": 100.0,
+      "influencerPrice": 26.2,
+      "loyaltyPrice": null,
+      "priceNote": "No Loyalty price on Shopify bundles.",
+      "sortOrder": 70
+    },
+    {
+      "category": "bundle",
+      "name": "DETOX PREMIUM BUNDLE",
+      "code": null,
+      "handle": "detox-premium-bundle-1",
+      "skuRetail": "042416221119",
+      "skuAffiliate": "042416221119",
+      "skuInfluencer": "042416221119",
+      "skuLoyalty": null,
+      "pv": null,
+      "gv": null,
+      "bv": null,
+      "itemCount": 13,
+      "scanner": false,
+      "affiliateValue": null,
+      "contents": [
+        {
+          "item": "VITALPRO",
+          "qty": 1
+        },
+        {
+          "item": "VITALAGE COLLAGEN",
+          "qty": 1
+        },
+        {
+          "item": "V-DAILY SACHET",
+          "qty": 1
+        },
+        {
+          "item": "V-ORGANEX",
+          "qty": 1
+        },
+        {
+          "item": "V-ITAREN",
+          "qty": 1
+        },
+        {
+          "item": "V-FORTYFLORA",
+          "qty": 1
+        },
+        {
+          "item": "V-CONTROL",
+          "qty": 1
+        },
+        {
+          "item": "V-GLUTATION PLUS",
+          "qty": 1
+        },
+        {
+          "item": "V-NRGY",
+          "qty": 1
+        },
+        {
+          "item": "V-TEDETOX",
+          "qty": 4
+        }
+      ],
+      "retailPrice": 465.0,
+      "affiliatePrice": 310.0,
+      "influencerPrice": 74.3,
+      "loyaltyPrice": null,
+      "priceNote": "No Loyalty price on Shopify bundles.",
+      "sortOrder": 71
+    }
+  ]
+}

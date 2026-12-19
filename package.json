@@ -1,0 +1,30 @@
+{
+  "name": "amish-orders",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Mobile-friendly order entry for Vital Health Global sales representatives.",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "dev": "concurrently -k \"npm:dev:server\" \"npm:dev:client\"",
+    "dev:server": "node --disable-warning=ExperimentalWarning server/index.js",
+    "dev:client": "vite",
+    "build": "vite build",
+    "start": "NODE_ENV=production node --disable-warning=ExperimentalWarning server/index.js",
+    "test": "node --disable-warning=ExperimentalWarning --test test/flow.test.js",
+    "test:ui": "node --disable-warning=ExperimentalWarning test/ui.e2e.mjs"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.4",
+    "concurrently": "^9.1.2",
+    "playwright-core": "^1.49.1",
+    "vite": "^6.0.6"
+  }
+}

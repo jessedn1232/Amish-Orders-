@@ -1,0 +1,10 @@
+{
+  "name": "Amish Orders",
+  "short_name": "Amish Orders",
+  "description": "Vital Health Global order entry for sales representatives.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f4efe6",
+  "theme_color": "#124e32",
+  "icons": []
+}
